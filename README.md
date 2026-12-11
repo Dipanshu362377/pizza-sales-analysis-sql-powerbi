@@ -62,7 +62,7 @@ Analysis of one full year (Jan–Dec 2015) of sales from a pizza restaurant: **4
 
 ## Author
 **Dipanshu Chauhan**
-[LinkedIn](https://www.linkedin.com/in/dipanshu-chauhan) · [GitHub](https://github.com/Dipanshu362377)
+[LinkedIn](https://www.linkedin.com/in/dipanshu-chauhan-964919292/) · [GitHub](https://github.com/Dipanshu362377)
 
 ---
 *Dataset: public Pizza Sales dataset (Kaggle).*
